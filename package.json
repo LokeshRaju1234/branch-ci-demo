@@ -1,0 +1,13 @@
+{
+  "name": "branch-ci-demo",
+  "version": "1.0.0",
+  "description": "Demo project for branch-based CI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
